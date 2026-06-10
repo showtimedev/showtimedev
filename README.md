@@ -4,13 +4,11 @@
 
 # Shouken Lopez-Itomura
 
-**AI evaluation & Python backend · document intelligence · OCR**
-
-I turn messy carrier PDFs into structured, validated data. I also spend a lot of time checking model output and deciding when not to trust it. That second part is most of the job.
+I turn messy carrier PDFs into structured, validated data. Most of my time goes to checking model output and deciding when not to trust it. That part is the job.
 
 [shouken.dev](https://www.shouken.dev) · [ovrscope.com](https://ovrscope.com) · [LinkedIn](https://www.linkedin.com/in/shouken/) · [email](mailto:lopez.shouken@icloud.com)
 
-<sub>Denver, CO · Remote (UTC−7) · EN native · JP proficient · ES conversational</sub>
+<sub>Denver, CO · Remote, UTC-7 · EN native · JP proficient · ES conversational</sub>
 
 </div>
 
@@ -18,7 +16,7 @@ I turn messy carrier PDFs into structured, validated data. I also spend a lot of
 
 ## What I do
 
-- **Document intelligence in production.** OCR pipelines for insurance Statements of Loss. Tested on thousands of carrier PDFs across 5+ formats. They flag missed and underpaid line items against a building-code database.
+- **Document intelligence in production.** OCR pipelines for insurance Statements of Loss. Tested on thousands of carrier PDFs across 5+ formats. The pipeline flags missed and underpaid line items against a building-code database.
 - **LLM & vision-model evaluation.** I score model output on correctness, completeness, instruction-following, hallucination risk, and format. When something fails, that failure turns into a better prompt, schema, or validation rule.
 - **Human-in-the-loop systems.** Low-confidence extractions get routed to a person. The model doesn't get the final say when it isn't sure.
 - **Reproducible eval environments.** Docker, pinned deps, pytest. "Passes" means the same thing on every machine.
@@ -33,12 +31,12 @@ I turn messy carrier PDFs into structured, validated data. I also spend a lot of
 
 | Project | What it proves | Stack |
 |---|---|---|
-| [python-evaluation-sandbox](https://github.com/showtimedev/python-evaluation-sandbox) | Reproducible Dockerized test environments, plus a broken-dependency exercise (`make break`, then fix it) | Python · Docker · pytest · Hypothesis |
+| [python-evaluation-sandbox](https://github.com/showtimedev/python-evaluation-sandbox) | Reproducible Dockerized test environments. Includes a broken dependency exercise. Run `make break`, then fix it | Python · Docker · pytest · Hypothesis |
 | [ocr-statement-extraction](https://github.com/showtimedev/ocr-statement-extraction) | Full pipeline. Synthetic PDF in, parsed, validated, confidence-scored, low rows sent to a review queue. Min-not-mean scoring, arithmetic reconciliation | Python · pdfplumber · Pydantic |
 | [llm-output-evaluation-samples](https://github.com/showtimedev/llm-output-evaluation-samples) | Six hand-written model-output evaluations against a 6-criterion rubric, with a failure taxonomy | Rubric design · Model comparison |
-| [llm-comparison-dashboard](https://llm-comparison-dashboard-shouken.netlify.app) *(live)* | Side-by-side model comparison with a scoring matrix and JSON export. Runs with zero API keys in demo mode | JavaScript · Netlify |
-| [Ovrscope](https://ovrscope.com) *(live)* | The production platform. End-to-end insurance supplement generation with LLM-assisted review and human-in-the-loop validation | FastAPI · OCR · AWS · Vercel |
-| [SHO](https://sho-sigma.vercel.app) *(live)* | Interactive e-commerce concept, shipped solo from idea to deploy. Frontend and product judgment | JavaScript · AI video · Vercel |
+| [llm-comparison-dashboard](https://github.com/showtimedev/llm-comparison-dashboard) · [live](https://llm-comparison-dashboard-shouken.netlify.app) | Side-by-side model comparison with a scoring matrix and JSON export. Runs with zero API keys in demo mode | JavaScript · Netlify |
+| [Ovrscope](https://ovrscope.com) · live | The production platform. End-to-end insurance supplement generation with LLM-assisted review and human-in-the-loop validation | FastAPI · OCR · AWS · Vercel |
+| [SHO](https://sho-sigma.vercel.app) · live | Interactive e-commerce concept, shipped solo from idea to deploy. Frontend and product judgment | JavaScript · AI video · Vercel |
 
 ---
 
@@ -46,7 +44,7 @@ I turn messy carrier PDFs into structured, validated data. I also spend a lot of
 
 <img src="https://skillicons.dev/icons?i=python,javascript,typescript,fastapi,flask,docker,postgres,sqlite,git&perline=9" alt="core stack" />
 
-<img src="https://skillicons.dev/icons?i=aws,vercel,netlify,nodejs,github,vscode&perline=9" alt="infra and tools" />
+<img src="https://skillicons.dev/icons?i=aws,vercel,netlify,nodejs,github&perline=9" alt="infra and tools" />
 
 **AI tooling:** Claude Code · Cursor · Windsurf · Kiro · Antigravity. I use these every day to move faster. Every line still gets reviewed, tested, and owned.
 
@@ -56,7 +54,7 @@ I turn messy carrier PDFs into structured, validated data. I also spend a lot of
 
 - LLM output evaluation and benchmark design
 - OCR, document understanding, and data extraction
-- Failure-mode analysis. The taxonomy of plausible-but-wrong
+- Failure-mode analysis: the taxonomy of plausible-but-wrong
 - Backend systems that admit what they don't know
 
 ---
