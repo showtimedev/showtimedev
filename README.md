@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=900&color=2F81F7&center=true&vCenter=true&width=620&lines=AI+Evaluation+%26+Python+Backend+Engineer;OCR+%E2%86%92+Extraction+%E2%86%92+LLM+Review+%E2%86%92+Human+Validation;I+break+model+outputs+for+a+living." alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=900&color=2F81F7&center=true&vCenter=true&width=720&lines=AI+Evaluation+%26+Python+Backend+Engineer;OCR+%E2%86%92+Extraction+%E2%86%92+LLM+Review+%E2%86%92+Human+Validation;I+break+model+outputs+for+a+living." alt="typing intro" />
 
 # Shouken Lopez-Itomura
 
