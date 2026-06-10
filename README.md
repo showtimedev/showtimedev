@@ -10,7 +10,9 @@
 
   [![Portfolio](https://img.shields.io/badge/Portfolio-shouken.dev-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.shouken.dev)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-shouken-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shouken/)
-  [![Email](https://img.shields.io/badge/Email-lopez.shouken%40icloud.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lopez.shouken@icloud.com)
+  [![Ovrscope](https://img.shields.io/badge/Ovrscope-live-2ea043?style=for-the-badge&logo=fastapi&logoColor=white)](https://ovrscope.com)
+
+  <sub>📍 Denver, CO · Remote (UTC−7) · EN native · JP proficient · ES conversational</sub>
 
 </div>
 
@@ -18,8 +20,8 @@
 
 ## 🔬 What I do
 
-- **Document intelligence in production** — OCR pipelines for insurance Statements of Loss, tested across thousands of carrier PDFs in 5+ formats
-- **LLM & vision-model evaluation** — rubric-based scoring for correctness, completeness, instruction-following, hallucination risk, and format compliance
+- **Document intelligence in production** — OCR pipelines for insurance Statements of Loss, validated across thousands of carrier PDFs in 5+ formats, flagging missed and underpaid line items against a proprietary building-code database
+- **LLM & vision-model evaluation** — rubric-based scoring for correctness, completeness, instruction-following, hallucination risk, and format compliance; documented failure modes get converted into better prompts, schemas, and validation logic
 - **Human-in-the-loop systems** — confidence scoring that routes low-trust extractions to human review instead of pretending models are always right
 - **Reproducible eval environments** — Dockerized, pinned, pytest-verified; "passes" means the same thing on every machine
 
@@ -37,7 +39,8 @@
 | **[ocr-statement-extraction](https://github.com/showtimedev/ocr-statement-extraction)** | Full pipeline: synthetic PDF → parse → validate → confidence-score → human review queue. Min-not-mean scoring, arithmetic reconciliation | Python · pdfplumber · Pydantic |
 | **[llm-output-evaluation-samples](https://github.com/showtimedev/llm-output-evaluation-samples)** | Six hand-written model-output evaluations against a 6-criterion rubric, with a failure taxonomy | Rubric design · Model comparison |
 | **[llm-comparison-dashboard](https://llm-comparison-dashboard-shouken.netlify.app)** 🔗 *live* | Side-by-side model comparison with a scoring matrix + JSON export — works with zero API keys (demo mode) | JavaScript · Netlify |
-| **[Ovrscope](https://www.shouken.dev)** 🔗 *live* | The production platform: end-to-end insurance supplement generation with LLM-assisted review | FastAPI · OCR · AWS · Vercel |
+| **[Ovrscope](https://ovrscope.com)** 🔗 *live* | The production platform: end-to-end insurance supplement generation with LLM-assisted review + human-in-the-loop validation | FastAPI · OCR · AWS · Vercel |
+| **[SHO](https://sho-sigma.vercel.app)** 🔗 *live* | Interactive e-commerce concept site shipped solo, concept to deploy — frontend execution + product/UX judgment | JavaScript · AI video · Vercel |
 
 ---
 
@@ -61,7 +64,12 @@
 - OCR / document understanding & data extraction
 - Failure-mode analysis (the taxonomy of plausible-but-wrong)
 - Backend systems that admit what they don't know
-- 🗣 EN (native) · JP (proficient) · ES (conversational)
+
+---
+
+## 🎓 Background
+
+CS coursework at the University of Colorado Boulder · Harvard CS50 (2023) · Building production AI systems solo since early 2025 — architecture, backend, evaluation, and QA all owned end to end.
 
 ---
 
