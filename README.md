@@ -6,7 +6,7 @@
 
 I turn messy carrier PDFs into structured, validated data. Most of my time goes to checking model output and deciding when not to trust it. That part is the job.
 
-[shouken.dev](https://www.shouken.dev) · [ovrscope.com](https://ovrscope.com) · [LinkedIn](https://www.linkedin.com/in/shouken/) · [email](mailto:lopez.shouken@icloud.com)
+[shouken.dev](https://www.shouken.dev) · [ovrscope.com](https://ovrscope.com) · [LinkedIn](https://www.linkedin.com/in/shouken/) · [email](mailto:shouken@bandarmail.com)
 
 <sub>Denver, CO · Remote, UTC-7 · EN native · JP proficient · ES conversational</sub>
 
